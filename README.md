@@ -20,6 +20,7 @@ This project collection highlights:
 - portfolio organization for small game projects
 
 ## Featured games
+
 - AI Snake Game
   - browser-based snake game with score tracking and restart flow
 - Mini Games Hub
@@ -38,6 +39,7 @@ This project collection highlights:
 - Terminal-based CLI games
 
 ## Repository structure
+
 ```text
 GameArcadeHub/
 ├── README.md
