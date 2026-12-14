@@ -21,6 +21,7 @@ This project collection highlights:
 
 ## Featured games
 
+
 - AI Snake Game
   - browser-based snake game with score tracking and restart flow
 - Mini Games Hub
