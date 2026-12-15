@@ -93,6 +93,7 @@ games/ai-snake/index.html
 - problem solving through small interactive builds
 
 ## Project value
+
 This repository is a clean showcase of beginner-to-intermediate game development work and is useful for demonstrating creative coding, logical thinking, and practical implementation skills on GitHub.
 
 ## Future improvements
