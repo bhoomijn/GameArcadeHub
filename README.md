@@ -79,12 +79,14 @@ python hangman.py
 ```
 
 ### Browser game
+
 Open the following file in any browser:
 ```bash
 games/ai-snake/index.html
 ```
 
 ## Skills showcased
+
 - game logic design
 - user input validation
 - event handling
